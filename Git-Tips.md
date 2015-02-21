@@ -25,4 +25,6 @@ git操作のTips
 
 * fork元をups という名前で branchに追加  
   $ git remote add ups https://github.com/o3project/odenos.git  
+  $ git fetch ups  
+  $ git branch -a  // 確認  
 
