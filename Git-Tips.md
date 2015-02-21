@@ -22,3 +22,7 @@ git操作のTips
 
   $ git config --global user.name "taro yamada"  
   $ git config --global user.email taro@example.com  
+
+* fork元をups という名前で branchに追加  
+  $ git remote add ups https://github.com/o3project/odenos.git  
+
