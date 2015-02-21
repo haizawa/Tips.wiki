@@ -4,16 +4,21 @@ git操作のTips
 * git tag
 
  [tag追加]  
-  > git tag 1.0.0                     // tagを付ける  
-  > git push origin --tags            // remoteにpush  
+  $ git tag 1.0.0                     // tagを付ける  
+  $ git push origin --tags            // remoteにpush  
 
  [tag削除]  
-  > git tag -d 1.0.0                  // tagを削除  
-  > git push origin :refs/tags/1.0.0  // remoteから削除  
+  $ git tag -d 1.0.0                  // tagを削除  
+  $ git push origin :refs/tags/1.0.0  // remoteから削除  
 
-* git remote
+* git remote  
 
- [originの設定]
-  > git remote rm origin               // 設定削除  
-  > git remote add origin https://github.com/xxxx.git   
-  > git push -u origin master  
+ [originの設定]  
+  $ git remote rm origin               // 設定削除  
+  $ git remote add origin https://github.com/xxxx.git   
+  $ git push -u origin master  
+
+* git config  
+
+  $ git config --global user.name "taro yamada"  
+  $ git config --global user.email taro@example.com  
