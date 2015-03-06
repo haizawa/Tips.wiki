@@ -28,3 +28,5 @@ git操作のTips
   $ git fetch ups  
   $ git branch -a  // 確認  
 
+* proxy設定
+  $ git config --global http.proxy <host_ip>:<port>
