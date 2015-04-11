@@ -30,3 +30,9 @@ git操作のTips
 
 * proxy設定
   $ git config --global http.proxy [host_ip]:[port]
+
+* tag削除（ローカル）  
+ $ git branch -d branch_name  
+* tag削除（リモート）  
+ $ git push origin :branch_name  
+
