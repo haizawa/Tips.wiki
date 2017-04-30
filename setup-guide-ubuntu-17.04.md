@@ -14,7 +14,6 @@ ubuntu17.04でのセットアップガイド(執筆中)
 ### 1.githubから odenosのcloneを取得する
 
 <pre>
-  $ sudo apt-get install git
   $ git clone https://github.com/o3project/odenos.git
 </pre>
 
