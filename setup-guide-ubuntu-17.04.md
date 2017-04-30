@@ -7,9 +7,16 @@ ubuntu17.04でのセットアップガイド(執筆中)
 # ODENOSのセットアップ手順
 
 ### [前提条件]
- * ubuntu17.04がインストール済みであること
+ * ubuntu server 17.04がインストール済みであること
  * sudo を使用できるユーザであること
  * インターネットに繋がる環境(apt-getなどでライブラリを取得する為)
+
+### 0.ubuntu-desktopのインストール
+ * desktop環境を入れておきます。（GUIを使用しない場合は不要）
+<pre>
+  $ sudo apt-get install ubuntu-desktop
+</pre>
+
 
 ### 1.githubから odenosのcloneを取得する
 
@@ -60,5 +67,4 @@ ubuntu17.04でのセットアップガイド(執筆中)
   $ ./odenos stop     # ... odenos終了
   $ ./odenos restart  # ... odenos再起動
 </pre>
-
 
