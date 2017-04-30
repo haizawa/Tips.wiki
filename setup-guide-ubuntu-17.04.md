@@ -34,6 +34,38 @@ ubuntu17.04でのセットアップガイド(執筆中)
  * ODENOSはJava上で動作する。
  * ”1. Setup” に従って redis-serverのセットアップとJavaのセットアップを行う。
 
+### 1-1. redis-server
+
+1. Install redis-server(version >= 2.8.4)
+
+   ```
+   $ sudo apt-get install redis-server
+   ```
+
+2. Edit the following parameters in */etc/redis/redis.conf*
+   * bind 0.0.0.0
+   * timeout 0
+   * client-output-buffer-limit pubsub 256mb 256mb 60
+
+3. Restart redis-server
+
+   ```
+   $ sudo service redis-server restart
+   ```
+
+### 1-2. Java Environment
+
+1. Install java-1.8 and maven
+
+   ```
+   $ sudo add-apt-repository ppa:webupd8team/java
+   $ sudo apt-get update
+   $ sudo apt-get install oracle-java8-installer
+   $ sudo apt-get install oracle-java8-set-default
+   $ export JAVA_HOME=/usr/lib/jvm/java-8-oracle
+   $ sudo apt-get install maven curl
+   ```
+
 ### 3.ビルド
   mvn packageコマンドにてODENOSをビルドする。
 <pre>
@@ -67,4 +99,3 @@ ubuntu17.04でのセットアップガイド(執筆中)
   $ ./odenos stop     # ... odenos終了
   $ ./odenos restart  # ... odenos再起動
 </pre>
-
