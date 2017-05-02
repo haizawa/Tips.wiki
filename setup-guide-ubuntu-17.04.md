@@ -11,6 +11,9 @@ ubuntu17.04でのセットアップガイド(執筆中)
  * sudo を使用できるユーザであること
  * インターネットに繋がる環境(apt-getなどでライブラリを取得する為)
 
+### [update]
+ * redis-server 
+ * java8からjava9に変更
 ### 0.ubuntu-desktopのインストール
  * desktop環境を入れておきます。（GUIを使用しない場合は不要）
 <pre>
@@ -55,9 +58,14 @@ ubuntu17.04でのセットアップガイド(執筆中)
 
 ### 1-2. Java Environment
 
-1. Install java-1.8 and maven
+1. Install java-1.9 and maven
 
    ```
+   $ sudo add-apt-repository ppa:webupd8team/java
+   $ sudo apt-get update
+   $ sudo apt-get install oracle-java9-installer
+
+
    $ sudo add-apt-repository ppa:webupd8team/java
    $ sudo apt-get update
    $ sudo apt-get install oracle-java8-installer
