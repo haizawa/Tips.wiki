@@ -81,6 +81,17 @@ ubuntu17.04でのセットアップガイド(執筆中)
   $ mvn package
 </pre>
 
+
+   ```
+$ mvn package
+[ERROR] Error executing Maven.
+[ERROR] java.lang.IllegalStateException: Unable to load cache item
+[ERROR] Caused by: Unable to load cache item
+[ERROR] Caused by: Could not initialize class com.google.inject.internal.cglib.core.$ReflectUtils
+   ```
+
+
+
 [Tips] meaven の proxy設定が必要な場合は、/etc/maven/settings.xml の porxyの項目を編集する
 
 ```
