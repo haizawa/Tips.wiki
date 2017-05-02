@@ -71,6 +71,8 @@ ubuntu17.04でのセットアップガイド(執筆中)
      Java HotSpot(TM) 64-Bit Server VM (build 9-ea+162, mixed mode)
    $ javac -version
      javac 9-ea
+   $ export JAVA_HOME=/usr/lib/jvm/java-9-oracle
+   $ sudo apt-get install maven
 
    $ sudo add-apt-repository ppa:webupd8team/java
    $ sudo apt-get update
