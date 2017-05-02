@@ -11,8 +11,8 @@ ubuntu17.04でのセットアップガイド(執筆中)
  * sudo を使用できるユーザであること
  * インターネットに繋がる環境(apt-getなどでライブラリを取得する為)
 
-### [update]
- * redis-server 
+### [update info]
+ * Redis server v=3.2.1 sha=00000000:0 malloc=jemalloc-3.6.0 bits=64 build=8ab9de078b62748e
  * java8からjava9に変更
 ### 0.ubuntu-desktopのインストール
  * desktop環境を入れておきます。（GUIを使用しない場合は不要）
