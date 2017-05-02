@@ -73,13 +73,6 @@ ubuntu17.04でのセットアップガイド(執筆中)
      javac 9-ea
    $ export JAVA_HOME=/usr/lib/jvm/java-9-oracle
    $ sudo apt-get install maven
-
-   $ sudo add-apt-repository ppa:webupd8team/java
-   $ sudo apt-get update
-   $ sudo apt-get install oracle-java8-installer
-   $ sudo apt-get install oracle-java8-set-default
-   $ export JAVA_HOME=/usr/lib/jvm/java-8-oracle
-   $ sudo apt-get install maven curl
    ```
 
 ### 3.ビルド
