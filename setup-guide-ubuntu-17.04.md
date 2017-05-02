@@ -69,6 +69,8 @@ ubuntu17.04でのセットアップガイド(執筆中)
      java version "9-ea"
      Java(TM) SE Runtime Environment (build 9-ea+162)
      Java HotSpot(TM) 64-Bit Server VM (build 9-ea+162, mixed mode)
+   $ javac -version
+     javac 9-ea
 
    $ sudo add-apt-repository ppa:webupd8team/java
    $ sudo apt-get update
