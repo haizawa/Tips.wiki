@@ -65,6 +65,10 @@ ubuntu17.04でのセットアップガイド(執筆中)
    $ sudo apt-get update
    $ sudo apt-get install oracle-java9-installer
    $ sudo apt-get install oracle-java9-set-default
+   $ java -version
+     java version "9-ea"
+     Java(TM) SE Runtime Environment (build 9-ea+162)
+     Java HotSpot(TM) 64-Bit Server VM (build 9-ea+162, mixed mode)
 
    $ sudo add-apt-repository ppa:webupd8team/java
    $ sudo apt-get update
